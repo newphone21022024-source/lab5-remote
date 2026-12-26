@@ -1,2 +1,2 @@
-print("Hello Git")
+print("Hello, GitHub! Update title")
 print("Second line")
